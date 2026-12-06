@@ -374,6 +374,7 @@ Real-life applications can require complex pipelines, including SQL or graph dat
 * [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/) by Lilian Weng: A more theoretical article about LLM agents.
 * [LangChain - OpenAI's RAG](https://blog.langchain.dev/applying-openai-rag/): Overview of the RAG strategies employed by OpenAI, including post-processing.
 * [DSPy in 8 Steps](https://dspy-docs.vercel.app/docs/building-blocks/solving_your_task): General-purpose guide to DSPy introducing modules, signatures, and optimizers.
+* [AI Cloud Status Monitor MCP](https://www.mcpstamp.com/free-servers/ai-cloud-status-monitor-mcp/) - Public MCP server for checking live status and active incidents across AI model and cloud providers.
 
 ---
 ### 5. Agents
