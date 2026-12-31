@@ -171,6 +171,20 @@ An in-depth knowledge of the Transformer architecture is not required, but it's 
 - **Attention mechanisms**: Master the core concepts of attention mechanisms, particularly self-attention and its variants. Understand how these mechanisms enable LLMs to process long-range dependencies and maintain context throughout sequences.
 - **Sampling techniques**: Explore various text generation approaches and their tradeoffs. Compare deterministic methods like greedy search and beam search with probabilistic approaches like temperature sampling and nucleus sampling.
 
+**Try it.** Which takes more tokens, a postcard or the flag of Wales? Predict the answer before you run this with [tiktoken](https://github.com/openai/tiktoken) 0.12.0. The escapes keep the flag's invisible Unicode tags intact.
+
+```python
+import tiktoken
+
+card = "Dear Mum, Wales is lovely. It rained all week. A sheep ate our map. Send help."
+flag = "\U0001f3f4\U000e0067\U000e0062\U000e0077\U000e006c\U000e0073\U000e007f"
+for name in ("cl100k_base", "o200k_base"):
+    enc = tiktoken.get_encoding(name)
+    print(name, len(enc.encode(card)), len(enc.encode(flag)))
+```
+
+The postcard stays at 22 tokens. The flag goes from 21 to 26. Try replacing `flag` with `flag[0]` to see how much of the total comes from the tag sequence.
+
 📚 **References**:
 * [Visual intro to Transformers](https://www.youtube.com/watch?v=wjZofJX0v4M) by 3Blue1Brown: Visual introduction to Transformers for complete beginners.
 * [LLM Visualization](https://bbycroft.net/llm) by Brendan Bycroft: Interactive 3D visualization of LLM internals.
